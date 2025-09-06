@@ -1,0 +1,118 @@
+/* /* Body background gradient */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #d0e7ff 0%, #ffffff 50%, #a1c4fd 100%);
+  font-family: 'Inter', sans-serif;
+}
+
+/* Card container */
+.auth-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Logo + Name + Slogan */
+.logo {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  color: #3b82f6;
+}
+.academy-name {
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: #1e3a8a;
+  margin-bottom: 0.25rem;
+}
+.slogan {
+  font-size: 0.95rem;
+  color: #1e40af;
+  margin-bottom: 1rem;
+}
+
+/* Input fields */
+.input-field {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s;
+  text-align: center;
+}
+
+.input-field:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* Buttons */
+.submit-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #3b82f6;
+  color: #ffffff;
+  width: 100%;
+  margin-top: 1rem;
+  transition: all 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #2563eb;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+}
+
+/* Consent buttons */
+.consent-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.consent-btn {
+  border: 1px solid #cbd5e1;
+  background-color: #ffffff;
+  color: #1e3a8a;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.consent-btn.active {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  border-color: #1e3a8a;
+}
+
+/* Toggle mode */
+.toggle-mode {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+
+.toggle-mode button {
+  color: #3b82f6;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.toggle-mode button:hover {
+  text-decoration: underline;
+}
+ */main {
+}

@@ -1,0 +1,31 @@
+// Example: AuthForm.js
+const handleSubmit = (e) => {
+  e.preventDefault();
+
+  // Basic required fields
+  if (!email || !password) {
+    alert("Email and password are required");
+    return;
+  }
+
+  // Email format check
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailRegex.test(email)) {
+    alert("Please enter a valid email address");
+    return;
+  }
+
+  // South African ID number check (13 digits)
+  if (mode === "signup" && !/^\d{13}$/.test(idNumber)) {
+    alert("Please enter a valid 13-digit South African ID number");
+    return;
+  }
+
+  // Consent check
+  if (mode === "signup" && !Object.values(consents).includes(true)) {
+    alert("Please consent to at least one department");
+    return;
+  }
+
+  navigate("/phase-selection");
+};

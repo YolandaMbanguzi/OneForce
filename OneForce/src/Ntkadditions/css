@@ -1,0 +1,101 @@
+:root {
+  --primary-green: #4A8B3B;
+  --accent-orange: #F7941D;
+  --light-bg: #fdfdfd;
+  --dark-text: #333;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--light-bg);
+  color: var(--dark-text);
+  margin: 0;
+  padding: 0;
+}
+
+/* Smart Navigation */
+.smart-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: var(--primary-green);
+  padding: 0.5rem 1rem;
+  color: white;
+}
+
+.smart-nav .logo-title {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.smart-nav .nav-logo {
+  height: 40px;
+  margin-right: 0.5rem;
+}
+
+.smart-nav .nav-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.smart-nav .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.smart-nav .nav-links li {
+  cursor: pointer;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.smart-nav .nav-links li:hover {
+  background-color: var(--accent-orange);
+}
+
+.smart-nav .nav-links li.active {
+  background-color: var(--accent-orange);
+  font-weight: bold;
+}
+
+/* Buttons */
+button, .submit-btn {
+  background-color: var(--accent-orange);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover, .submit-btn:hover {
+  background-color: #e68312;
+}
+
+/* Inputs */
+.input-field {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Consent Buttons */
+.consent-btn {
+  background-color: #ccc;
+  color: #333;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  margin: 0.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.consent-btn.active {
+  background-color: var(--primary-green);
+  color: white;
+}
